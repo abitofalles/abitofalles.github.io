@@ -196,3 +196,10 @@ footer p { margin: 6px 0 0; }
 }
 
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Subscribe call-to-action ---------- */
+.subscribe { display: flex; justify-content: center; margin-top: 22px; }
+
+.btn.big { font-size: 1.35rem; padding: 12px 30px 14px; }
+
+.btn.big svg { width: 26px; height: 26px; }

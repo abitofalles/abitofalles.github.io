@@ -1,5 +1,5 @@
 // Shows YouTube channel stats from /data/youtube.json.
-// That file is refreshed once a day by a GitHub Action, so visitors never connect to YouTube.
+// That file is refreshed every hour by a GitHub Action, so visitors never connect to YouTube.
 (async () => {
   const box = document.getElementById('stats');
   if (!box) return;

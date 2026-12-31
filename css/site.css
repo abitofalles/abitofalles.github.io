@@ -205,3 +205,8 @@ footer p { margin: 6px 0 0; }
 .btn.big { font-size: 1.35rem; padding: 12px 30px 14px; }
 
 .btn.big svg { width: 26px; height: 26px; }
+
+/* "More coming soon" placeholder card: same shape, not clickable */
+.card.soon { background: transparent; border: 3px dashed var(--line); cursor: default; }
+.card.soon:hover { transform: none; border-color: var(--line); }
+.card.soon h3, .card.soon p { color: var(--ink-soft); }

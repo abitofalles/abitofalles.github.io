@@ -1,0 +1,5 @@
+# a bit of alles: all pages may be crawled
+User-agent: *
+Allow: /
+
+Sitemap: https://abitofalles.com/sitemap.xml

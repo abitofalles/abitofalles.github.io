@@ -10,7 +10,7 @@
   --leaf-soft: #e3f1cf;
   --rose-soft: #fde0d6;
   --radius: 24px;
-  --font: 'Pacifico', 'Brush Script MT', cursive;
+  --font: 'Fira Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -23,8 +23,8 @@ body {
   color: var(--ink);
   font-family: var(--font);
   font-size: 18px;
-  line-height: 1.7;
-  letter-spacing: 0.01em;
+  line-height: 1.6;
+  letter-spacing: 0;
 }
 
 a { color: inherit; }
@@ -33,7 +33,7 @@ img { max-width: 100%; display: block; }
 
 .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
 
-h1, h2, h3 { font-family: var(--font); font-weight: 400; line-height: 1.3; margin: 0; }
+h1, h2, h3 { font-family: var(--font); font-weight: 700; line-height: 1.25; margin: 0; }
 
 /* ---------- Hero ---------- */
 .hero { padding-top: 20px; }
@@ -168,13 +168,13 @@ footer a:hover { text-decoration: underline; }
 footer p { margin: 6px 0 0; }
 
 /* ---------- Legal pages: plain font for long German text ---------- */
-.legal { max-width: 720px; margin: 36px auto 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.6; letter-spacing: 0; }
+.legal { max-width: 720px; margin: 36px auto 0; font-family: var(--font); font-size: 16px; line-height: 1.6; letter-spacing: 0; }
 
 .legal .back { display: inline-block; margin-bottom: 18px; font-weight: 600; text-decoration: none; }
 
 .legal h1 { font-size: 2.4rem; margin-bottom: 18px; }
 
-.legal h2 { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 700; font-size: 1.2rem; text-align: left; margin: 26px 0 8px; }
+.legal h2 { font-family: var(--font); font-weight: 700; font-size: 1.2rem; text-align: left; margin: 26px 0 8px; }
 
 .legal p, .legal address { color: var(--ink-soft); font-style: normal; }
 
@@ -210,3 +210,10 @@ footer p { margin: 6px 0 0; }
 .card.soon { background: transparent; border: 3px dashed var(--line); cursor: default; }
 .card.soon:hover { transform: none; border-color: var(--line); }
 .card.soon h3, .card.soon p { color: var(--ink-soft); }
+
+/* ---------- One font: Fira Sans weights ---------- */
+.tagline { font-weight: 600; }
+.stat .num { font-weight: 700; line-height: 1.2; }
+.card h3 { font-size: 1.2rem; }
+.btn { font-weight: 600; }
+.btn.big { font-size: 1.2rem; }
